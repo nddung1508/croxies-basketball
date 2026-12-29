@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Góp trụ rổ mới cho sân Croxies, Đông Hà</title>
+<meta name="description" content="Cùng góp một cặp trụ rổ chuẩn FIBA cho sân Croxies ở Đông Hà. Xem sân bằng bản đồ 3D, coi trận 3v3 mô phỏng và quét mã QR để ủng hộ.">
+<link rel="canonical" href="https://eastriverbasket.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Croxies Basketball">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://eastriverbasket.com/">
+<meta property="og:title" content="Góp trụ rổ mới cho sân Croxies">
+<meta property="og:description" content="Cùng góp một cặp trụ rổ chuẩn FIBA cho sân Croxies ở Đông Hà. Xem sân bằng bản đồ 3D, coi trận 3v3 mô phỏng và quét mã QR để ủng hộ.">
+<meta property="og:image" content="https://eastriverbasket.com/img/share-home.jpg?v=3">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cầu thủ áo trắng bật nhảy ném bóng về phía trụ rổ trên nền vàng, bên cạnh dòng chữ Góp trụ rổ mới cho sân Croxies">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#121315">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<script src="tabs.js"></script>
+<link rel="modulepreload" href="vendor/three-0.188.min.js">
+<link rel="modulepreload" href="game.js">
+<link rel="modulepreload" href="players.js">
+<script type="module" src="app.js"></script>
+<script type="module" src="court.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<header>
+  <a class="name" href="/">Croxies<span> Basketball</span></a>
+  <nav aria-label="Trang"><a href="/" aria-current="page"><i></i>Sân bóng</a><a href="/croxies">Croxies</a><a href="/thanh-vien">Thành viên</a><a href="/east-river"><span>Câu chuyện về </span>East River</a></nav>
+</header>
+<main>
+  <section class="opening">
+    <div class="stage">
+      <canvas id="court" role="img" aria-label="Mô hình 3D sân Croxies nhìn từ drone: sân lát gạch xám, hai trụ rổ trắng ở hai đầu, các bồn cỏ và cây xung quanh."></canvas>
+      <p class="board" hidden><span>Croxies <b>0</b></span><span><b>0</b> East River</span><small>Trận đấu mô phỏng cho vui</small></p>
+      <div class="views games" role="group" aria-label="Trận đấu mô phỏng">
+        <button type="button" data-game="3" aria-pressed="false">Đấu 3v3</button>
+        <button type="button" data-game="5" aria-pressed="false">Đấu 5v5</button>
+      </div>
+      <div class="views" role="group" aria-label="Góc nhìn">
+        <button type="button" data-view="drone" aria-pressed="true">Drone</button>
+        <button type="button" data-view="top" aria-pressed="false">Từ trên</button>
+        <button type="button" data-view="hoop" aria-pressed="false">Dưới rổ</button>
+      </div>
+    </div>
+    <div class="sheet">
+      <h1>Góp trụ rổ mới cho sân Croxies</h1>
+      <div>
+        <p class="amount"><strong><span id="raised">21</span> triệu</strong> <span>đã góp trên <span id="target">40</span> triệu đồng</span></p>
+        <div class="run">
+          <progress value="21" max="40" aria-label="Số tiền đã góp, triệu đồng"></progress>
+          <svg class="ball" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#d9692c"/><path d="M20 1v38M1 20h38M6.5 6.5c8 7 8 20 0 27M33.500 6.500c-8 7-8 20 0 27" fill="none" stroke="#3a1a0c" stroke-width="2"/></svg>
+          <svg class="goal" viewBox="0 0 44 60" aria-hidden="true"><path d="M41 2v56" stroke="#f0f1ee" stroke-width="4"/><path d="M8 26l5 20M18 26l1 20M28 26l-3 20M36 26l-5 20M9 33l24 8M34 33l-22 8" stroke="#aab2ba" stroke-width="1.500" fill="none"/><path d="M5 25h36" stroke="#e2572b" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+      <a class="button" href="#ung-ho">Ủng hộ sân</a>
+    </div>
+  </section>
+
+  <section class="give" id="ung-ho">
+    <svg class="lines" viewBox="0 0 800 600" fill="none" stroke="#fff" stroke-width="9" aria-hidden="true"><path d="M40 600V430a360 360 0 0 1 720 0v170M270 600V290h260v310M270 290a130 130 0 0 1 260 0"/><path d="M270 290a130 130 0 0 0 260 0" stroke-dasharray="34 26"/></svg>
+    <div class="hoop"><div class="qr"><img src="img/qr-vietcombank.png" width="900" height="900" loading="lazy" alt="Mã VietQR chuyển khoản tới tài khoản Vietcombank 9896989999"></div>
+      <svg viewBox="0 0 200 142" fill="none" aria-hidden="true"><path d="M20 26L42 54L58 82L72 110L82 138M43 26L61 54L75 82L86 110L94 138M43 26L42 54L42 82L57 110L70 138M66 26L81 54L92 82L100 110L106 138M66 26L61 54L58 82L57 110L58 138M89 26L100 54L108 82L114 110L118 138M89 26L81 54L75 82L72 110L70 138M111 26L119 54L125 82L128 110L130 138M111 26L100 54L92 82L86 110L82 138M134 26L139 54L142 82L143 110L142 138M134 26L119 54L108 82L100 110L94 138M157 26L158 54L158 82L143 110L130 138M157 26L139 54L125 82L114 110L106 138M180 26L158 54L142 82L128 110L118 138" stroke="#f4f5f1" stroke-width="2.5" stroke-linejoin="round"/><path d="M78 0h44v18H78z" fill="#e8622c"/><path d="M12 22h176" stroke="#e8622c" stroke-width="10" stroke-linecap="round"/></svg></div>
+    <div>
+      <h2>Quét mã, góp tùy tâm</h2>
+      <dl>
+        <div><dt>Số tài khoản Vietcombank</dt><dd class="account">9896989999</dd></div>
+        <div><dt>Chủ tài khoản</dt><dd>DINH NGOC HIEU</dd></div>
+        <div><dt>Nội dung chuyển khoản</dt><dd>Croxies Donate + tên của bạn</dd></div>
+      </dl>
+      <div class="actions">
+        <button class="button" type="button" id="copy" data-account="9896989999">Chép số tài khoản</button>
+        <a class="button quiet" href="img/qr-vietcombank.png" download="croxies-qr.png">Tải mã QR</a>
+      </div>
+      <p class="status" id="copy-status" role="status"></p>
+    </div>
+  </section>
+
+  <section class="gold goalpost">
+    <h2>Còn <span id="left">19</span> triệu là đủ một cặp trụ</h2>
+    <ol>
+      <li><strong>14/12</strong><span>Bắt đầu đợt góp cho cặp trụ rổ chuẩn FIBA giá 40 triệu đồng</span></li>
+      <li><strong>31/12</strong><span>Kết thúc đợt góp</span></li>
+      <li><strong>1/2027</strong><span>Dự kiến lắp xong trụ mới</span></li>
+      <li><strong>Tết</strong><span>Kịp giải Tết K LEAGUE</span></li>
+    </ol>
+    <p>Số tiền trên trang được cập nhật ngày 23/12/2026.</p>
+  </section>
+
+  <section class="where">
+    <img src="img/moc/san-toi.webp" width="1200" height="900" loading="lazy" alt="Nhóm người chơi đứng dưới trụ rổ sân Croxies lúc trời tối">
+    <div>
+      <h2>Sân ở đường Trường Chinh, Đông Hà</h2>
+      <p>Bản đồ 3D dựng theo video drone quay tại sân. Vị trí trụ rổ, vạch kẻ và bồn cây được đo từ hình, nên có thể lệch đôi chút so với thực tế. Ánh đèn, nhà cửa và hàng cây phía xa chỉ để minh họa.</p>
+      <div class="actions"><a class="button" href="https://maps.app.goo.gl/G8xoLptJnVbM4Thi6">Chỉ đường tới sân</a><a class="button quiet" href="https://www.facebook.com/croxiesbasketballclub">Facebook Croxies</a></div>
+    </div>
+  </section>
+</main>
+<footer><span>Croxies Basketball và East River Basketball Team</span><nav aria-label="Facebook"><a href="https://www.facebook.com/croxiesbasketballclub">Facebook Croxies</a><a href="https://www.facebook.com/61556437557245">Facebook East River</a></nav></footer>
+</body>
+</html>

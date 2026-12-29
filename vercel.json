@@ -1,0 +1,36 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.eastriverbasket\\.com|croxies-basketball\\.vercel\\.app)"
+        }
+      ],
+      "destination": "https://eastriverbasket.com/:path",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(fonts|vendor)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/img/((?!qr-).*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ]
+}
